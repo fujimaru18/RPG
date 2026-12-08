@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c8b55daf226a9e41bcadb71ea0e9473, type: 3}
+  m_Name: "Quest_05_T\xECm th\u1EAFng"
+  m_EditorClassIdentifier: Assembly-CSharp::QuestSO
+  questName: "T\xECm th\u1EAFng"
+  questDescription: "T\xECm Th\u1EAFng,  ng\u01B0\u1EDDi m\u1EB7c \u0111\u1ED3 xanh"
+  questLevel: 4
+  objectives:
+  - description: "T\xECm th\u1EAFng xanh"
+    target: {fileID: 11400000, guid: f8aaae96b6a8d614eb414becd3a0e42e, type: 2}
+    requiredAmount: 1
+  rewards:
+  - itemSO: {fileID: 11400000, guid: 7138d5db449d0ce438bf147768a4c2d5, type: 2}
+    quantity: 10
+  - itemSO: {fileID: 11400000, guid: 8084980c8caa61a448b2b867a2dd9e53, type: 2}
+    quantity: 2

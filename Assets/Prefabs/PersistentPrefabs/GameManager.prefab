@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2913925541706380354
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4987992449845854470}
+  - component: {fileID: 648716613361658772}
+  - component: {fileID: 1146431544011518506}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4987992449845854470
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2913925541706380354}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.71344995, y: 1.31963, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &648716613361658772
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2913925541706380354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fcc2d9f87d320c4f80bdaa4c56da08b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  dialogueManager: {fileID: 0}
+  dialogueHistoryTracker: {fileID: 0}
+  locationHistoryTracker: {fileID: 0}
+  questManager: {fileID: 0}
+  persistentObjects:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+--- !u!114 &1146431544011518506
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2913925541706380354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b7f0208cf7f9e84d8dd62d7edd164eb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveLoadManager
+  statsManager: {fileID: 0}
+  inventoryManager: {fileID: 0}
+  questManager: {fileID: 0}
+  allSkillSlots:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  allItems:
+  - {fileID: 11400000, guid: 7138d5db449d0ce438bf147768a4c2d5, type: 2}
+  - {fileID: 11400000, guid: 6bafe567c0fbc354ab616bed3a9099f0, type: 2}
+  - {fileID: 11400000, guid: 8084980c8caa61a448b2b867a2dd9e53, type: 2}
+  - {fileID: 11400000, guid: badc37e99a6cc55458f181926f619018, type: 2}
+  - {fileID: 11400000, guid: c84f4013c0381af4da633319743c6a33, type: 2}
+  allQuests:
+  - {fileID: 11400000, guid: fb6450e980c43b540a8d4912e9071c78, type: 2}
+  - {fileID: 11400000, guid: d6c60aec056e0f246b8a0943d7d1092d, type: 2}
+  - {fileID: 11400000, guid: a6066666b9e28ca49828a5052baaabc9, type: 2}
+  - {fileID: 11400000, guid: a8c1e39eb494e8b4096c8fbf85195dca, type: 2}

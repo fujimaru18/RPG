@@ -1,0 +1,203 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Idle
+    m_Hash: 1008081451
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Torch_Red_0
+      m_Hash: 481508685
+      m_Sprite: {fileID: -4230181108591323607, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 8777388641641696378, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_1
+      m_Hash: 733220315
+      m_Sprite: {fileID: 1276301746398581189, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 7289106625145917395, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_2
+      m_Hash: 851270753
+      m_Sprite: {fileID: 8474622326328232153, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 6563495107105060230, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_3
+      m_Hash: 96103671
+      m_Sprite: {fileID: -4071349217737685964, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -2718780732279233981, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_4
+      m_Hash: 467597652
+      m_Sprite: {fileID: -7369122931189845133, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -3563705805885922832, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_5
+      m_Hash: 752470466
+      m_Sprite: {fileID: 914313290774012156, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 8757872799773580616, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_6
+      m_Hash: 902862968
+      m_Sprite: {fileID: -7114989445226215597, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 6806364753432413300, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    m_FromMain: 1
+    m_EntryOverrideCount: 7
+  - m_Name: Move
+    m_Hash: 252483654
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Torch_Red_7
+      m_Hash: 47687918
+      m_Sprite: {fileID: 7099923657110077353, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -8676763838232251490, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_8
+      m_Hash: 308852095
+      m_Sprite: {fileID: -1649346297522608045, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 6587575489424863480, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_9
+      m_Hash: 628065769
+      m_Sprite: {fileID: -7044588005900942876, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -4649307110469801079, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_10
+      m_Hash: 636575856
+      m_Sprite: {fileID: -7250923013278643159, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -5350870462702088880, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_11
+      m_Hash: 318132454
+      m_Sprite: {fileID: -759784588031407353, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -743100397886644504, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_12
+      m_Hash: 201261404
+      m_Sprite: {fileID: -462455619930006344, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 6366584411652875701, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    m_FromMain: 1
+    m_EntryOverrideCount: 6
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Torch_Red_13
+      m_Hash: 1022898634
+      m_Sprite: {fileID: -4045980632669398402, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 6650235719180979789, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_14
+      m_Hash: 580691049
+      m_Sprite: {fileID: 2400894962720278677, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -2292804030775991083, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_15
+      m_Hash: 362517759
+      m_Sprite: {fileID: 3118926007335269732, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 8444722779903732438, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_16
+      m_Hash: 210945349
+      m_Sprite: {fileID: 9113646813091510599, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 5308740645727054198, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_17
+      m_Hash: 999683539
+      m_Sprite: {fileID: 6248227852262120436, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -8175694481049523811, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_18
+      m_Hash: 724232258
+      m_Sprite: {fileID: 6084245027050260555, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -5552232036246018689, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    m_FromMain: 1
+    m_EntryOverrideCount: 6
+  - m_Name: Attack_Down
+    m_Hash: 222982463
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Torch_Red_19
+      m_Hash: 472766676
+      m_Sprite: {fileID: -2997398667913583680, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -7214844403715748582, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_20
+      m_Hash: 249312179
+      m_Sprite: {fileID: -5878108617965649021, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 4338798451457133823, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_21
+      m_Hash: 970654501
+      m_Sprite: {fileID: 4362545556120400592, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 157586050839780054, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_22
+      m_Hash: 550654623
+      m_Sprite: {fileID: 5867112988911455960, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 3963220145696015614, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_23
+      m_Hash: 399860233
+      m_Sprite: {fileID: -2701350933335208944, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -7369646498216302835, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_24
+      m_Hash: 162658218
+      m_Sprite: {fileID: -6788512504216807580, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -308179443233466684, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    m_FromMain: 1
+    m_EntryOverrideCount: 6
+  - m_Name: Attack_Up
+    m_Hash: 518617208
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Torch_Red_25
+      m_Hash: 1052165948
+      m_Sprite: {fileID: -6152072047719948750, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -8912942771199552999, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_26
+      m_Hash: 666867334
+      m_Sprite: {fileID: -7947289817204367736, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 829214079118854761, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_27
+      m_Hash: 280536592
+      m_Sprite: {fileID: 6443348011037700053, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 6587287232380290893, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_28
+      m_Hash: 506753
+      m_Sprite: {fileID: -4146183439964304651, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -3613194450452872922, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_29
+      m_Hash: 922782487
+      m_Sprite: {fileID: 9055524857887277902, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 4254220321314900722, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    - m_Name: Torch_Red_30
+      m_Hash: 398918386
+      m_Sprite: {fileID: 8493538717480454915, guid: fbf21976ae59edc408acf04719eb9f3a, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -3636304627072001104, guid: 5be82e6a1f72e3a499230f2577b3fd4c, type: 3}
+    m_FromMain: 1
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: c149d48f1306b9f48be5c47ed48539f4
+  m_ModificationHash: 639110887846340469
+  m_Version: 1

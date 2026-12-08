@@ -1,0 +1,148 @@
+{
+    "maxHealth": 25,
+    "currentHealth": 16,
+    "speed": 5.0,
+    "damage": 1,
+    "gold": 9,
+    "inventorySlots": [
+        {
+            "itemName": "Meat",
+            "quantity": 2
+        },
+        {
+            "itemName": "Mushroom",
+            "quantity": 2
+        },
+        {
+            "itemName": "",
+            "quantity": 0
+        }
+    ],
+    "availablePoints": 96,
+    "skills": [
+        {
+            "index": 0,
+            "currentLevel": 5,
+            "isUnlocked": true
+        },
+        {
+            "index": 1,
+            "currentLevel": 0,
+            "isUnlocked": true
+        },
+        {
+            "index": 2,
+            "currentLevel": 0,
+            "isUnlocked": true
+        },
+        {
+            "index": 3,
+            "currentLevel": 0,
+            "isUnlocked": true
+        },
+        {
+            "index": 4,
+            "currentLevel": 0,
+            "isUnlocked": false
+        },
+        {
+            "index": 5,
+            "currentLevel": 0,
+            "isUnlocked": false
+        },
+        {
+            "index": 6,
+            "currentLevel": 0,
+            "isUnlocked": false
+        },
+        {
+            "index": 7,
+            "currentLevel": 0,
+            "isUnlocked": false
+        },
+        {
+            "index": 8,
+            "currentLevel": 0,
+            "isUnlocked": false
+        },
+        {
+            "index": 9,
+            "currentLevel": 0,
+            "isUnlocked": false
+        },
+        {
+            "index": 10,
+            "currentLevel": 0,
+            "isUnlocked": false
+        },
+        {
+            "index": 11,
+            "currentLevel": 0,
+            "isUnlocked": false
+        },
+        {
+            "index": 12,
+            "currentLevel": 0,
+            "isUnlocked": true
+        },
+        {
+            "index": 13,
+            "currentLevel": 0,
+            "isUnlocked": true
+        },
+        {
+            "index": 14,
+            "currentLevel": 0,
+            "isUnlocked": true
+        },
+        {
+            "index": 15,
+            "currentLevel": 0,
+            "isUnlocked": false
+        },
+        {
+            "index": 16,
+            "currentLevel": 0,
+            "isUnlocked": false
+        },
+        {
+            "index": 17,
+            "currentLevel": 0,
+            "isUnlocked": false
+        },
+        {
+            "index": 18,
+            "currentLevel": 0,
+            "isUnlocked": false
+        },
+        {
+            "index": 19,
+            "currentLevel": 0,
+            "isUnlocked": false
+        },
+        {
+            "index": 20,
+            "currentLevel": 0,
+            "isUnlocked": false
+        },
+        {
+            "index": 21,
+            "currentLevel": 0,
+            "isUnlocked": false
+        },
+        {
+            "index": 22,
+            "currentLevel": 0,
+            "isUnlocked": false
+        },
+        {
+            "index": 23,
+            "currentLevel": 0,
+            "isUnlocked": false
+        }
+    ],
+    "completedQuests": [
+        "Quest_05_Tìm thắng"
+    ],
+    "activeQuests": []
+}

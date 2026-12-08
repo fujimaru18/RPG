@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7127a6e05c073ef499bf5d0140f46a9c, type: 3}
+  m_Name: "\u0110\u1ED9 Mixi_Quest_Leo n\xFAi"
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: eea4160029f61684485ee40fded29f47, type: 2}
+    text: "C\u1EADu l\xEAn ng\u1ECDn n\xFAi kia r\u1ED3i \xE0"
+  - speaker: {fileID: 11400000, guid: eea4160029f61684485ee40fded29f47, type: 2}
+    text: "Quay l\u1EA1i xem c\xF3 g\xEC \u1EDF \u0111\xF3 kh\xF4ng"
+  options: []
+  offerQuestOnEnd: {fileID: 0}
+  requiredCompletedQuests: []
+  turnInQuestOnEnd: {fileID: 0}
+  requiredNPCs: []
+  requiredLocations:
+  - {fileID: 11400000, guid: 19de792d40e5567488c06bb5391e8ac3, type: 2}
+  requiredItems: []
+  removeAfterPlay: 0
+  removeTheseOnPlay: []

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7127a6e05c073ef499bf5d0140f46a9c, type: 3}
+  m_Name: "\u0110\u1ED9 Mixi_Quest_T\xECm FanMU_Complete"
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: eea4160029f61684485ee40fded29f47, type: 2}
+    text: "Th\u1EBF c\xF3 th\u1EA5y ng\u01B0\u1EDDi m\u1EB7c \xE1o xanh kh\xF4ng"
+  options: []
+  offerQuestOnEnd: {fileID: 0}
+  requiredCompletedQuests: []
+  turnInQuestOnEnd: {fileID: 0}
+  requiredNPCs:
+  - {fileID: 11400000, guid: 141630f417995d24eabf071ad8a93398, type: 2}
+  requiredLocations: []
+  requiredItems: []
+  removeAfterPlay: 1
+  removeTheseOnPlay:
+  - {fileID: 11400000, guid: 32b9d3ceeb1c8eb49959b07d610c54ba, type: 2}

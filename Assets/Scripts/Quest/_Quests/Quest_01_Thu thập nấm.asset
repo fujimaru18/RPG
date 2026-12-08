@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c8b55daf226a9e41bcadb71ea0e9473, type: 3}
+  m_Name: "Quest_01_Thu th\u1EADp n\u1EA5m"
+  m_EditorClassIdentifier: Assembly-CSharp::QuestSO
+  questName: "Thu th\u1EADp n\u1EA5m"
+  questDescription: "N\u1EA5m r\u1EA5t ngon, h\xE3y \u0111i t\xECm"
+  questLevel: 1
+  objectives:
+  - description: "Thu th\u1EADp 3 n\u1EA5m"
+    target: {fileID: 11400000, guid: badc37e99a6cc55458f181926f619018, type: 2}
+    requiredAmount: 3
+  rewards:
+  - itemSO: {fileID: 11400000, guid: 7138d5db449d0ce438bf147768a4c2d5, type: 2}
+    quantity: 10
+  - itemSO: {fileID: 11400000, guid: 6bafe567c0fbc354ab616bed3a9099f0, type: 2}
+    quantity: 10
